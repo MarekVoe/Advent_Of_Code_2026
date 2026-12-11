@@ -40,7 +40,6 @@ int main(int argc, char *argv[]) {
 
     loadInput(input, "./inputs/input_2");
     strcat(pattern, "roygbv\0");
-    strcat(pattern, "\0");
 
     for (size_t i = 0; i < strlen(input); i++) {
         if (input[i] == pattern[currentPos % 6]) {
